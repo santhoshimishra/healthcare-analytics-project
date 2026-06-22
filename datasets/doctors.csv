@@ -1,0 +1,51 @@
+doctor_id,doctor_name,specialization,department_id,years_experience,consultation_fee,joining_date
+DOC1001,Dr. Samiha Bansal,Cardiologist,DEP001,13,1417,2011-03-07
+DOC1002,Dr. Myra Ahluwalia,Neurologist,DEP002,15,997,2021-05-14
+DOC1003,Dr. Tiya Dasgupta,Orthopedic Surgeon,DEP003,5,2994,2019-05-07
+DOC1004,Dr. Hansh Lad,Pediatrician,DEP004,6,2297,2016-06-18
+DOC1005,Dr. Advik Basak,Oncologist,DEP005,21,1037,2023-06-18
+DOC1006,Dr. Sahil Bir,Dermatologist,DEP006,19,1679,2009-05-08
+DOC1007,Dr. Taimur Dass,Gynecologist,DEP007,4,1152,2009-02-07
+DOC1008,Dr. Amani Sarraf,Physician,DEP008,16,2512,2010-04-18
+DOC1009,Dr. Hrishita Vaidya,Cardiologist,DEP001,5,1785,2015-06-04
+DOC1010,Dr. Anya Date,Neurologist,DEP002,5,2538,2011-11-02
+DOC1011,Dr. Adira Swamy,Orthopedic Surgeon,DEP003,4,1307,2006-10-16
+DOC1012,Dr. Mahika Zachariah,Pediatrician,DEP004,10,1053,2013-12-15
+DOC1013,Dr. Manikya Dada,Oncologist,DEP005,21,2424,2007-10-06
+DOC1014,Dr. Hrishita Goel,Dermatologist,DEP006,4,1705,2023-05-13
+DOC1015,Dr. Samiha Keer,Gynecologist,DEP007,4,1345,2025-05-10
+DOC1016,Dr. Neysa Samra,Physician,DEP008,12,2516,2015-05-26
+DOC1017,Dr. Nitara Bhagat,Cardiologist,DEP001,7,1282,2014-12-07
+DOC1018,Dr. Drishya Kaul,Neurologist,DEP002,21,2063,2010-08-08
+DOC1019,Dr. Anahi Deshpande,Orthopedic Surgeon,DEP003,20,1540,2019-11-02
+DOC1020,Dr. Vritika Dar,Pediatrician,DEP004,6,1569,2013-10-07
+DOC1021,Dr. Aradhya Venkatesh,Oncologist,DEP005,14,1199,2017-05-14
+DOC1022,Dr. Sahil Char,Dermatologist,DEP006,20,1057,2024-03-09
+DOC1023,Dr. Shray Desai,Gynecologist,DEP007,21,1044,2021-08-25
+DOC1024,Dr. Pranay Wali,Physician,DEP008,22,1643,2015-11-29
+DOC1025,Dr. Anahita Kala,Cardiologist,DEP001,18,2977,2014-05-07
+DOC1026,Dr. Kismat Sant,Neurologist,DEP002,16,2086,2021-11-01
+DOC1027,Dr. Ishita Bera,Orthopedic Surgeon,DEP003,17,2656,2021-12-28
+DOC1028,Dr. Oorja Venkataraman,Pediatrician,DEP004,14,2027,2022-06-18
+DOC1029,Dr. Aayush Bhargava,Oncologist,DEP005,10,1536,2009-02-16
+DOC1030,Dr. Divyansh Sunder,Dermatologist,DEP006,25,1799,2006-07-22
+DOC1031,Dr. Shalv Lalla,Gynecologist,DEP007,5,2029,2013-06-01
+DOC1032,Dr. Anvi Walia,Physician,DEP008,19,2827,2010-12-27
+DOC1033,Dr. Seher Chaudhari,Cardiologist,DEP001,13,2638,2021-08-18
+DOC1034,Dr. Bhamini Brahmbhatt,Neurologist,DEP002,12,1099,2017-04-09
+DOC1035,Dr. Neelofar Tella,Orthopedic Surgeon,DEP003,6,2896,2012-04-19
+DOC1036,Dr. Riya Sridhar,Pediatrician,DEP004,16,1475,2025-03-04
+DOC1037,Dr. Taran Viswanathan,Oncologist,DEP005,27,2201,2024-04-14
+DOC1038,Dr. Prisha Raju,Dermatologist,DEP006,7,2802,2008-05-05
+DOC1039,Dr. Himmat Anne,Gynecologist,DEP007,16,960,2014-11-16
+DOC1040,Dr. Jayesh Karan,Physician,DEP008,24,1117,2021-04-11
+DOC1041,Dr. Alisha Vasa,Cardiologist,DEP001,27,2085,2016-01-21
+DOC1042,Dr. Purab Chaudhari,Neurologist,DEP002,13,2234,2009-04-09
+DOC1043,Dr. Tejas Gulati,Orthopedic Surgeon,DEP003,22,2834,2019-12-26
+DOC1044,Dr. Hridaan Thaker,Pediatrician,DEP004,21,2668,2022-08-11
+DOC1045,Dr. Devansh Tank,Oncologist,DEP005,5,1183,2011-03-01
+DOC1046,Dr. Ishaan Devi,Dermatologist,DEP006,11,2741,2013-07-29
+DOC1047,Dr. Tanya Kale,Gynecologist,DEP007,25,1066,2022-01-09
+DOC1048,Dr. Fateh D’Alia,Physician,DEP008,4,2068,2016-08-07
+DOC1049,Dr. Mishti Dyal,Cardiologist,DEP001,23,2625,2024-02-13
+DOC1050,Dr. Nakul Khare,Neurologist,DEP002,12,2380,2006-07-11
