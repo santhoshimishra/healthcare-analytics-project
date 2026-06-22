@@ -355,6 +355,6 @@ This project demonstrates practical expertise in healthcare analytics, business 
 
 Aspiring Data Analyst | PostgreSQL | SQL | Power BI | Excel
 
-🔗 GitHub: [Santhoshi Mishra](https://github.com/yourusername)
+🔗 GitHub: [Santhoshi Mishra](https://github.com/santhoshimishra)
 
-🔗 LinkedIn: [Santhoshi Mishra](https://www.linkedin.com/in/yourprofile)
+🔗 LinkedIn: [Santhoshi Mishra](https://www.linkedin.com/in/santhoshimishra)
